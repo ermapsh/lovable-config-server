@@ -28,3 +28,6 @@ logging:
     zipkin2.reporter: DEBUG
     org.springframework.boot.zipkin: DEBUG
     io.micrometer.tracing: DEBUG
+
+jwt:
+  secret-key: 338bce30c9eefe6f2bfdd4be4db8a6725750210e6076c01347ce78645af20b88
