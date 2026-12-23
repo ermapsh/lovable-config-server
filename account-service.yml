@@ -4,7 +4,7 @@ server:
 
 spring:
   datasource:
-  url: jdbc:postgresql://localhost:5432/account_service_db
+  url: jdbc:postgresql://localhost:5432/lovable-account-db
   username:
   password:
 
@@ -13,7 +13,3 @@ stripe:
     secret: fa22ab9a00c33b3aeaa1bad4d2a7f600f925b8835478654654b7ac79de28e56e
   webhook:
     secret: 835b2a27c201a12aad7920174230ee1424664f42820ffe6f71bfa77fa5ad4564
-
-app:
-  frontend:
-    url: ${APP_FRONTEND_URL:http://localhost:3000}
