@@ -1,38 +1,64 @@
-server:
-  port: 8080
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  kafka:
+    bootstrap-servers: localhost:29092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+    consumer:
+      group-id: lovable-clone-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "com.ermapsh.lovable.*"
+
+feign:
+  httpclient:
+    hc5:
+      enabled: true
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 5000
+
+jwt:
+  secret-key: 338bce30c9eefe6f2bfdd4be4db8a6725750210e6076c01347ce78645af20b88
 
 app:
-  security:
-    public-routes:
-      - "/api/v1/account/auth/login"
-      - "/api/v1/account/auth/signup"
-      - "/api/v1/account/webhooks/**"
-      - "/api/v1/workspace/public/**"
+  frontend:
+    url: http://localhost:8080/frontend
+  preview:
+    domain: localhost
+    namespace: lovable-apps
+    proxy-port: 8090
 
-spring:
-  cloud:
-    gateway.server.webflux:
-      routes:
-        # Account Service (context-path: /account)
-        - id: account-service
-          uri: ${ACCOUNT_SERVICE_URI:lb://account-service}
-          predicates:
-            - Path=/api/v1/account/**
-          filters:
-            - StripPrefix=2
-            
-         # Workspace Service (context-path: /workspace)
-        - id: workspace-service
-          uri: ${WORKSPACE_SERVICE_URI:lb://workspace-service}
-          predicates:
-            - Path=/api/v1/workspace/**
-          filters:
-            - StripPrefix=2
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  health:
+    config:
+      enabled: false
 
-        # Intelligence Service  (context-path: /intelligence)
-        - id: intelligence-service
-          uri: ${INTELLIGENCE_SERVICE_URI:lb://intelligence-service}
-          predicates:
-            - Path=/api/v1/intelligence/**
-          filters:
-            - StripPrefix=2
+logging:
+  level:
+    org.apache.kafka.clients: WARN
+    org.apache.kafka.common: WARN
+
+ACCOUNT_SERVICE_URI: http://account-service
+WORKSPACE_SERVICE_URI: http://workspace-service
+INTELLIGENCE_SERVICE_URI: http://intelligence-service
