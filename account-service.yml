@@ -4,7 +4,7 @@ server:
 
 spring:
   datasource:
-  url: jdbc:postgresql://localhost:5432/lovable-account-db
+  url: jdbc:postgresql://localhost:5432/lovable_account_db
   username:
   password:
 
