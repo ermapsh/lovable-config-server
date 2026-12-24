@@ -36,3 +36,6 @@ spring:
             - Path=/api/v1/intelligence/**
           filters:
             - StripPrefix=2
+
+jwt:
+  secretKey: 801c05b82f8c90089e88832f8d5956fe3a5e9988eaa3b50aaec772e0cfcd6cb9
