@@ -5,8 +5,8 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/lovable_intelligence_db
-    username: user
-    password: password
+    username: 
+    password: 
     driver-class-name: org.postgresql.Driver
 
   ai:
