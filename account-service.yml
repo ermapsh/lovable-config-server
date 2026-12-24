@@ -4,9 +4,9 @@ server:
 
 spring:
   datasource:
-  url: jdbc:postgresql://localhost:5432/lovable_account_db
-  username:
-  password:
+    url: jdbc:postgresql://localhost:5432/lovable_account_db
+    username:
+    password:
 
 stripe:
   api:
