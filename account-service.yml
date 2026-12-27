@@ -10,6 +10,6 @@ spring:
 
 stripe:
   api:
-    secret:  ${STRIPE_SECRET_KEY}
+    secret:  ${{ secrets.STRIPE_SECRET_KEY }}
   webhook:
     secret: 835b2a27c201a12aad7920174230ee1424664f42820ffe6f71bfa77fa5ad4564
