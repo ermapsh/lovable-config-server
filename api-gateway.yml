@@ -4,10 +4,14 @@ server:
 app:
   security:
     public-routes:
-      - "/api/v1/account/auth/login"
-      - "/api/v1/account/auth/signup"
-      - "/api/v1/account/webhooks/**"
-      - "/api/v1/workspace/public/**"
+      # - "/api/v1/account/auth/login"
+      # - "/api/v1/account/auth/signup"
+      # - "/api/v1/account/webhooks/**"
+      # - "/api/v1/workspace/public/**"
+      - "/account/auth/login"
+      - "/account/auth/signup"
+      - "/account/webhooks/**"
+      - "/workspace/public/**"
 
 # spring:
 #   cloud:
