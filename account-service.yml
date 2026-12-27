@@ -1,6 +1,7 @@
 server:
   port: 9050
-  servlet.context-path: /account
+  servlet:
+    context-path: /account
 
 spring:
   datasource:
