@@ -8,8 +8,6 @@ spring:
     url: jdbc:postgresql://localhost:5432/lovable_intelligence_db
     username: 
     password: 
-    driver-class-name: org.postgresql.Driver
-
   ai:
     model.chat: openai
     openai:
