@@ -13,4 +13,4 @@ stripe:
   api:
     secret: ${STRIPE_SECRET_KEY}
   webhook:
-    secret: 835b2a27c201a12aad7920174230ee1424664f42820ffe6f71bfa77fa5ad4564
+    secret: whsec_2a208c044bcb1384961fb8c43e48680513956e2fa42b2d3f2f997fed5f0b9221
