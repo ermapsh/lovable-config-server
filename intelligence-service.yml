@@ -1,3 +1,4 @@
+
 server:
   port: 9030
   servlet:
@@ -6,16 +7,17 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/lovable_intelligence_db
-    username: 
-    password: 
+    username:
+    password:
+
   ai:
     model.chat: openai
     openai:
-      api-key: i_will_not_tell_you
+      api-key: ${OPENROUTER_API_KEY}
       base-url: https://openrouter.ai/api
       chat:
         options:
-          model: google/gemini-3-flash-preview
+          model: nvidia/nemotron-3-ultra-550b-a55b:free
           temperature: 0.2
       embedding:
         options:
