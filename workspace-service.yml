@@ -14,7 +14,7 @@ spring:
       port: 6379
 
 minio:
-  url: http://localhost:9100
+  url: http://localhost:9010
   access-key: minioadmin
   secret-key: minioadmin123
   project-bucket: projects
