@@ -11,19 +11,12 @@ spring:
     password:
 
   ai:
-    model.chat: openai
     openai:
+      base-url: https://openrouter.ai/api
       api-key: ${OPENROUTER_API_KEY}
-      base-url: https://openrouter.ai/api/v1
-      # chat:
-      #   options:
-      #     model: nvidia/nemotron-3.5-super-vl:free
-      #     temperature: 0.2
       chat:
         options:
           model: z-ai/glm-5.3:free
+          max-tokens: 8192
           temperature: 0.2
-      embedding:
-        options:
-          model: qwen/qwen3-embedding-8b
 
