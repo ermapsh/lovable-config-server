@@ -21,7 +21,7 @@ spring:
       #     temperature: 0.2
       chat:
         options:
-          model: google/gemini-3-flash-preview
+          model: z-ai/glm-5.3:free
           temperature: 0.2
       embedding:
         options:
