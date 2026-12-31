@@ -59,6 +59,13 @@ logging:
     org.apache.kafka.clients: WARN
     org.apache.kafka.common: WARN
 
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+  paths-to-exclude: /internal/**
+
 #---- url created by cluster ---
 # ACCOUNT_SERVICE_URI: http://account-service
 # WORKSPACE_SERVICE_URI: http://workspace-service
