@@ -42,9 +42,8 @@ app:
     url: http://localhost:8080/frontend
   preview:
     domain: localhost
-    namespace: lovable-apps
+    namespace: lovable-previews
     proxy-port: 8090
-
 management:
   endpoints:
     web:
