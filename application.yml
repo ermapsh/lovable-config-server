@@ -85,7 +85,7 @@ eureka:
     register-with-eureka: false
     fetch-registry: false
 
-jwt.secretKey: ${JWT_SECRET}
+jwt.secretKey: 338bce30c9eefe6f2bfdd4be4db8a6725750210e6076c01347ce78645af20b88
 
 app:
   frontend:
