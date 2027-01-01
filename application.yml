@@ -98,7 +98,3 @@ app:
 ACCOUNT_SERVICE_URI: http://account-service
 WORKSPACE_SERVICE_URI: http://workspace-service
 INTELLIGENCE_SERVICE_URI: http://intelligence-service
-
-ACCOUNT_SERVICE_URI: http://account-service
-WORKSPACE_SERVICE_URI: http://workspace-service
-INTELLIGENCE_SERVICE_URI: http://intelligence-service
